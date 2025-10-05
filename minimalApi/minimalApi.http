@@ -1,0 +1,11 @@
+@minimalApi_HostAddress = http://localhost:5055
+
+GET {{minimalApi_HostAddress}}/swagger/
+Accept: application/json
+
+###
+
+GET {{minimalApi_HostAddress}}/swagger/1
+Accept: application/json
+
+###
