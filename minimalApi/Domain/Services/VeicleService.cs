@@ -21,7 +21,6 @@ namespace minimalApi.Domain.Services
             }
 
             var pageSize = 10;
-            // Corrigido: parênteses e ordem de operações
             query = query.Skip(((page ?? 1) - 1) * pageSize).Take(pageSize);
 
             return query.ToList();
