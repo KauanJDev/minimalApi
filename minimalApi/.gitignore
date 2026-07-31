@@ -1,5 +1,0 @@
-# appsettings sensíveis
-appsettings.json
-appsettings.Development.json
-appsettings.*.json
-!appsettings.Example.json'
